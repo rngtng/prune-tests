@@ -1,0 +1,19 @@
+tests/scan-partial-component.test.mjs
+  s_c5299275a7f991::t_af69c1cf1e8cfe 29-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ced93137c92f928b8e28318379c80e2a21cd2855",
+  "prompts": {},
+  "sessions": {
+    "s_c5299275a7f991": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7a1291bd-c4c9-4c46-bf09-e4fe5bd3cd4b",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Tobias Bielohlawek <tobias.bielohlawek@vinted.com>"
+    }
+  }
+}
