@@ -1,0 +1,31 @@
+.agents/plugin/server/rspec_cases.rb
+  s_105f903b6f967d::t_f02c5acd40ee94 5-6,26-27,193
+.github/workflows/check.yml
+  s_105f903b6f967d::t_5c9eba348d2917 19
+INSTALL.md
+  s_105f903b6f967d::t_492cb7008ce041 12
+README.md
+  s_105f903b6f967d::t_725a6756eda125 244
+scripts/rspec_cases.rb
+  s_105f903b6f967d::t_23d47ab12beba6 5-6,26-27,193
+scripts/scan-rspec.mjs
+  s_105f903b6f967d::t_55535804a07b4e 8,30
+scripts/scan.mjs
+  s_105f903b6f967d::t_f571f1ddc13554 696
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b749f36532fee2b10f07d679358049db630f5f79",
+  "prompts": {},
+  "sessions": {
+    "s_105f903b6f967d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a6157d05-92a4-4a23-91a8-b80931cf0c21",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Tobias Bielohlawek <tobias.bielohlawek@vinted.com>"
+    }
+  }
+}
