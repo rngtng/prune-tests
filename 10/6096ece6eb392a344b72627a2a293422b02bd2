@@ -1,0 +1,41 @@
+scripts/native/gotests/go.mod
+  s_c5299275a7f991::t_fc4c5f4e40b04b 1-3
+scripts/native/rspec_cases.rb
+  s_c5299275a7f991::t_250dfb3956c72f 1-210
+scripts/scan-native.mjs
+  s_c5299275a7f991::t_574ed7d8b8a66c 1-59
+tests/scan-partial-component.test.mjs
+  s_c5299275a7f991::t_f0d00927eb6442 29-30
+.github/workflows/check.yml
+  s_c5299275a7f991::t_b3f1eb4d338ec1 17-22
+scripts/scan.mjs
+  s_c5299275a7f991::t_574ed7d8b8a66c 22,132-147,306,346,421,450-459,579,658,666,697-703
+INSTALL.md
+  s_c5299275a7f991::t_b3f1eb4d338ec1 12
+SKILL.md
+  s_c5299275a7f991::t_b3f1eb4d338ec1 3,8-10
+  s_c5299275a7f991::t_c7e5c5098bc8e0 11
+tests/scan-native.test.mjs
+  s_c5299275a7f991::t_f728cb040e0578 193-198
+  s_c5299275a7f991::t_0a2ad12c8a00b9 1-192,199-251
+scripts/native/gotests/main.go
+  s_c5299275a7f991::t_fc4c5f4e40b04b 1-546
+README.md
+  s_c5299275a7f991::t_49ec064405ceed 242-247
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "106096ece6eb392a344b72627a2a293422b02bd2",
+  "prompts": {},
+  "sessions": {
+    "s_c5299275a7f991": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7a1291bd-c4c9-4c46-bf09-e4fe5bd3cd4b",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Tobias Bielohlawek <tobias.bielohlawek@vinted.com>"
+    }
+  }
+}
