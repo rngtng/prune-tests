@@ -1,0 +1,25 @@
+README.md
+  s_105f903b6f967d::t_8d7797c497cf38 246
+SKILL.md
+  s_105f903b6f967d::t_1e9cb5ae30aa51 8
+scripts/scan.mjs
+  s_105f903b6f967d::t_7404265163beab 454-456,698-699
+tests/scan-rspec.test.mjs
+  s_105f903b6f967d::t_8a46d7d9a2b1c4 99-100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "52dc57cc0cc79e0e628bd9a9ee79cec82ac07be3",
+  "prompts": {},
+  "sessions": {
+    "s_105f903b6f967d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a6157d05-92a4-4a23-91a8-b80931cf0c21",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Tobias Bielohlawek <tobias.bielohlawek@vinted.com>"
+    }
+  }
+}
