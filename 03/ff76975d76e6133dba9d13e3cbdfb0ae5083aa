@@ -1,0 +1,39 @@
+scripts/scan-rspec.mjs
+  s_c5299275a7f991::t_425f970a7eea9d 1-37
+.github/workflows/check.yml
+  s_c5299275a7f991::t_889aa6737294ee 17-19
+README.md
+  s_c5299275a7f991::t_889aa6737294ee 243,245,247
+  s_c5299275a7f991::t_425f970a7eea9d 242,244,246
+scripts/native/rspec_cases.rb
+  s_c5299275a7f991::t_889aa6737294ee 1-210
+SKILL.md
+  s_c5299275a7f991::t_425f970a7eea9d 3,8,10
+  s_c5299275a7f991::t_889aa6737294ee 9
+  s_c5299275a7f991::t_92c2e2c682c206 11
+scripts/scan.mjs
+  s_c5299275a7f991::t_425f970a7eea9d 22,303,576,655,663,696-699
+  s_c5299275a7f991::t_889aa6737294ee 135-144,343,418,447-456,694-695
+  s_c5299275a7f991::t_83959ba16b17bc 145-146
+INSTALL.md
+  s_c5299275a7f991::t_425f970a7eea9d 12
+tests/scan-rspec.test.mjs
+  s_c5299275a7f991::t_425f970a7eea9d 9,113-117,120,138
+  s_c5299275a7f991::t_889aa6737294ee 1-8,10-112,118-119,121-137,139-141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "03ff76975d76e6133dba9d13e3cbdfb0ae5083aa",
+  "prompts": {},
+  "sessions": {
+    "s_c5299275a7f991": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7a1291bd-c4c9-4c46-bf09-e4fe5bd3cd4b",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Tobias Bielohlawek <tobias.bielohlawek@vinted.com>"
+    }
+  }
+}
