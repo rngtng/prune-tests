@@ -1,0 +1,31 @@
+.agents/plugin/server/rspec_cases.rb
+  s_36c2ebc22eaff3::t_26da01ee5aaa26 47-52
+scripts/rspec_cases.rb
+  s_105f903b6f967d::t_1f63b74811af6f 47-52
+tests/scan-rspec.test.mjs
+  s_105f903b6f967d::t_e650e2aa2240f5 35-37,115
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "852236f5f884f33b2b1224e31fa33add393caefc",
+  "prompts": {},
+  "sessions": {
+    "s_105f903b6f967d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a6157d05-92a4-4a23-91a8-b80931cf0c21",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "Tobias Bielohlawek <tobias.bielohlawek@vinted.com>"
+    },
+    "s_36c2ebc22eaff3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9a92e6ee-e19e-4602-9c39-3c37b397d8e3",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Tobias Bielohlawek <tobias.bielohlawek@vinted.com>"
+    }
+  }
+}
