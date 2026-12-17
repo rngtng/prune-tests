@@ -1,0 +1,34 @@
+scripts/scan-rspec.mjs
+  s_754a07d55e6408::t_bd4115af102ea7 9,15-28,49,51-52
+scripts/rspec_cases.rb
+  s_754a07d55e6408::t_bd4115af102ea7 104-105,113,116,119-124
+  s_754a07d55e6408::t_1594dc4df58148 125
+SKILL.md
+  s_754a07d55e6408::t_f16a5c29a97456 10
+tests/scan-rspec.test.mjs
+  s_754a07d55e6408::t_7955c8b7815c87 65-88,94,100-103,141-153,173,184-204
+  s_754a07d55e6408::t_f8433fb8969c9b 205
+scripts/scan.mjs
+  s_754a07d55e6408::t_bd4115af102ea7 22,292,295-296,298,301,366
+README.md
+  s_754a07d55e6408::t_f16a5c29a97456 246
+.agents/plugin/server/rspec_cases.rb
+  s_754a07d55e6408::t_f16a5c29a97456 104-105,113,116,119-124
+  s_754a07d55e6408::t_021bf3bdd52575 125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "66c3512ff73c3df36232bccc6d894790322f9f4e",
+  "prompts": {},
+  "sessions": {
+    "s_754a07d55e6408": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ebf71eb4-d698-4090-b485-f87ee7a50d45",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Tobias Bielohlawek <tobias.bielohlawek@vinted.com>"
+    }
+  }
+}
